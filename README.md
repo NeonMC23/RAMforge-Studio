@@ -21,6 +21,20 @@ Nested `.git/`, native source/build trees, models, caches, and build outputs
 are excluded from this snapshot. See [WORKFLOW.md](WORKFLOW.md) for the local
 engineering and publication policy.
 
+## Crash consistency, calibration and diagnostics closure (2026-12-15)
+
+R10.17-C6C added durable pending optimization transactions with baseline-context
+recovery, real child-process kill coverage across apply/verification/decision/
+rollback/outcome, combined supervisor/session/config/journal/registry recovery,
+chronological calibration/validation split with abstention and baseline
+comparison, and runtime-status metric provenance with explicit unsupported
+values. Workspace tests: 1113 passed, 0 failed, 86 ignored; real Qwen2.5-1.5B
+runtime 34 passed, KV 1 passed. The 7,200-second soak was not run; no experiment
+exists and R10-E-33 remains incomplete.
+
+Evidence: [RAMforge R10.17-C6C handoff](https://github.com/NeonMC23/RAMforge/blob/main/docs/handoff/R10_17C6C_CLOSURE_2026-12-15.md).
+`forgeCORE` required no change.
+
 ## Overnight soak handoff (2026-12-12)
 
 R10.17-C6 added a committed overnight workflow, `scripts/run_overnight_soak.sh`,
