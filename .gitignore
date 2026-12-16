@@ -13,8 +13,10 @@ logs/
 *.log
 *.log.*
 
-# Git
+# Git / independent nested repositories (each owns its own history)
 .git/
+/RAMforge/
+/forgeCORE/
 RAMforge/.git/
 forgeCORE/.git/
 

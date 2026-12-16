@@ -1,3 +1,0 @@
-[workspace]
-members = ["crates/forge-core", "crates/forge-staging", "crates/forge-sys"]
-resolver = "2"
