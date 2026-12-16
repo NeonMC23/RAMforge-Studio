@@ -89,6 +89,8 @@ migration decision and preservation record.
   of reusable existing code and retained historical components.
 - [`docs/audit/2026-12-16_ECOSYSTEM_AUDIT.md`](docs/audit/2026-12-16_ECOSYSTEM_AUDIT.md)
   — pre-migration inventory and repository audit.
+- [`docs/audit/2026-12-16_MIGRATION_VERIFICATION.md`](docs/audit/2026-12-16_MIGRATION_VERIFICATION.md)
+  — post-migration preservation, parity and check results.
 - [`WORKFLOW.md`](WORKFLOW.md) — local multi-repository engineering workflow.
 
 ## Integration direction
